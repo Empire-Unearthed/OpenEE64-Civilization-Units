@@ -29,6 +29,9 @@ local UNIQUE_UNITS = {
     { 'x07 Ashikagu Arquebus',            'Inf07 - Arquebus',             { "japan" } },
 }
 
+-- The German Machine Gunner's gun armor is 8 in the game's data, the Machine Gun's 9: made the Machine Gun's
+unit "x10 German Machine Gunner" { gun_armor = unit "Inf10 - Machine Gun".gun_armor }
+
 -- The civilizations the units above need and the game lacks. The first declaration of a civilization wins (the
 -- game's own, then the mods in load order), so a mod that loads earlier and has one keeps its own. Each is a set of
 -- Civilization Builder picks, { category, level }, as Mods\mods.log lists them; era is its group in the list.
