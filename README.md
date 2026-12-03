@@ -14,7 +14,7 @@ unchanged.
 | Classical Greece              | Companion Cavalry     | Bronze Spear Cavalry |
 | Spain                         | Spanish Infantry      | Halberdier           |
 | Spain                         | Spanish Cavalryman    | Carabineers          |
-| England                       | Housecarl             | Long Sword           |
+| England, Great Britain        | Housecarl             | Long Sword           |
 | China                         | Chinese Pikeman       | Phalanx              |
 | Russia, Novaya Russia         | Black Robe            | Guardian             |
 | `persia`                      | Immortal              | Phalanx              |

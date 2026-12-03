@@ -20,7 +20,7 @@ local UNIQUE_UNITS = {
     { 'x04 Companion Cavalry',            'Cav04 - Bronze Spear Cavalry', { "classical_greece" } },
     { 'x07 Spanish Infantry',             'Inf08 - Halberdier',           { "spain" } },
     { 'x07 Spanish Cavalryman',           'Cav07 - Carabineers (gun)',    { "spain" } },
-    { 'x06 Housecarl',                    'Inf06 - LongSword',            { "england" } },
+    { 'x06 Housecarl',                    'Inf06 - LongSword',            { "england", "great_britain" } },
     { 'x04 Chinese Pikeman',              'Inf04 - Phalanx',              { "china" } },
     { 'x13 Black Robe',                   'Inf14 - Guardian',             { "russia", "novaya_russia" } },
     { 'x04 Persian Infantry "Immortal"',  'Inf04 - Phalanx',              { "persia" } },
