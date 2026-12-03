@@ -14,6 +14,7 @@ local UNIQUE_UNITS = {
     { 'x09 British Infantry',             'Inf09 - Grenadier',            { "great_britain", "england" } },
     { 'x10 German Machine Gunner',        'Inf10 - Machine Gun',          { "germany" } },
     { 'x10 German Infantry',              'Inf11 - Marine',               { "germany" } },
+    { 'x11 P38',                          'a Strafe Fighter11 ME262',     { "united_states" } },
     { 'x04 Royal Guard',                  'Inf04 - Short Sword',          { "classical_greece" } },
     { 'x04 Companion Cavalry',            'Cav04 - Bronze Spear Cavalry', { "classical_greece" } },
     { 'x07 Spanish Infantry',             'Inf08 - Halberdier',           { "spain" } },
@@ -29,8 +30,36 @@ local UNIQUE_UNITS = {
     { 'x07 Ashikagu Arquebus',            'Inf07 - Arquebus',             { "japan" } },
 }
 
--- The German Machine Gunner's gun armor is 8 in the game's data, the Machine Gun's 9: made the Machine Gun's
-unit "x10 German Machine Gunner" { gun_armor = unit "Inf10 - Machine Gun".gun_armor }
+-- copy_stats(to, from): the unit to gets every gameplay stat of the unit from, and keeps its own name, look, sounds,
+-- effects, technology and unit type. A stat either unit lacks is skipped and logged.
+local STATS = {
+    "hit_points", "attack", "range", "min_range", "reload_time", "line_of_sight", "target_search_interval",
+    "max_velocity", "acceleration", "angular_acceleration", "max_angular_velocity", "turret_max_angular_velocity",
+    "slope_speed_penalty", "firing_arc", "fires_while_moving", "fires_broadside", "shoots_high", "can_attack_ground",
+    "can_fire_over_walls", "missile_delay_time", "has_special_attack", "friendly_damage_factor",
+    "area_effect", "area_effect_template0", "area_effect_template1", "area_effect_template2", "area_effect_template3",
+    "pierce_armor", "shock_armor", "gun_armor", "arrow_armor", "laser_armor", "missile_armor",
+    "can_upgrade_area_effect", "can_upgrade_arrow_armor", "can_upgrade_gun_armor", "can_upgrade_laser_armor",
+    "can_upgrade_missile_armor", "can_upgrade_pierce_armor", "can_upgrade_range", "can_upgrade_repair",
+    "can_upgrade_shock_armor", "upgrade_table_index",
+    "flight_time", "cruise_altitude", "ammunition", "uses_ammunition", "ammo_type",
+    "conversion_resistance", "regeneration", "heal_delay", "heal_range", "heal_threshold", "healing_points",
+    "counter_kind1", "counter_kind2", "counter_kind3", "family", "category",
+    "transport_capacity", "transport_size", "garrison_capacity", "pop_limit_bonus", "work_rate",
+    "influence", "power", "power_regeneration", "leadership",
+}
+local function copy_stats(to, from)
+    local skipped = {}
+    for _, field in ipairs(STATS) do
+        local ok = pcall(function() unit(to) { [field] = unit(from)[field] } end)
+        if not ok then skipped[#skipped + 1] = field end
+    end
+    ee.log(to .. " has the stats of " .. from .. (#skipped > 0 and ("; skipped: " .. table.concat(skipped, ", ")) or ""))
+end
+
+-- Unique units whose stats differ a little from the unit they replace: made the same
+copy_stats("x10 German Machine Gunner", "Inf10 - Machine Gun")   -- gun armor 8 to 9
+copy_stats("x11 P38", "a Strafe Fighter11 ME262")                -- speed 1.10 to 1.05
 
 -- The civilizations the units above need and the game lacks. The first declaration of a civilization wins (the
 -- game's own, then the mods in load order), so a mod that loads earlier and has one keeps its own. Each is a set of

@@ -10,6 +10,7 @@ unchanged.
 | Great Britain, England        | British Infantry      | Grenadier            |
 | Germany                       | German Machine Gunner | Machine Gun          |
 | Germany                       | German Infantry       | Marine               |
+| United States                 | P-38 Lightning        | ME262                |
 | Classical Greece              | Royal Guard           | Short Sword          |
 | Classical Greece              | Companion Cavalry     | Bronze Spear Cavalry |
 | Spain                         | Spanish Infantry      | Halberdier           |
@@ -24,8 +25,9 @@ unchanged.
 | Japan                         | Samurai               | Long Sword           |
 | Japan                         | Ashikagu Arquebus     | Arquebus             |
 
-Each unique unit has the same hit points, attack, range, speed and armor as the unit it replaces. (The German
-Machine Gunner's gun armor is 8 in the game's data, to the Machine Gun's 9; the mod raises it to 9.)
+Each unique unit has the same hit points, attack, range, speed and armor as the unit it replaces. Two differed a little
+in the game's data (the German Machine Gunner's gun armor, the P-38's speed); the mod gives them every gameplay stat of
+the unit they replace (`copy_stats` in main.lua), keeping their own name, look and sounds.
 
 ## Civilizations added
 
