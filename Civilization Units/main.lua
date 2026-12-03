@@ -15,6 +15,10 @@ local UNIQUE_UNITS = {
     { 'x10 German Machine Gunner',        'Inf10 - Machine Gun',          { "germany" } },
     { 'x10 German Infantry',              'Inf11 - Marine',               { "germany" } },
     { 'x11 P38',                          'a Strafe Fighter11 ME262',     { "united_states" } },
+    { 'x a10 Albatros D.V.',              'a Fighter10 Sopwith Camel F.1', { "germany" } },
+    { 'x11 FW190',                        'a Fighter11 Spitfire',         { "germany" } },
+    { 'x10a Sopwith Triplane',            'a Strafe Fighter10 Fokker DR.1', { "great_britain", "england" } },
+    { 'x09 Agincourt Battleship',         's09 Royal Battleship',         { "great_britain", "england" } },
     { 'x04 Royal Guard',                  'Inf04 - Short Sword',          { "classical_greece" } },
     { 'x04 Companion Cavalry',            'Cav04 - Bronze Spear Cavalry', { "classical_greece" } },
     { 'x07 Spanish Infantry',             'Inf08 - Halberdier',           { "spain" } },
@@ -60,6 +64,14 @@ end
 -- Unique units whose stats differ a little from the unit they replace: made the same
 copy_stats("x10 German Machine Gunner", "Inf10 - Machine Gun")   -- gun armor 8 to 9
 copy_stats("x11 P38", "a Strafe Fighter11 ME262")                -- speed 1.10 to 1.05
+copy_stats("x a10 Albatros D.V.", "a Fighter10 Sopwith Camel F.1")   -- (the same already)
+copy_stats("x11 FW190", "a Fighter11 Spitfire")                      -- its turning and counters
+copy_stats("x10a Sopwith Triplane", "a Strafe Fighter10 Fokker DR.1") -- its counters
+copy_stats("x09 Agincourt Battleship", "s09 Royal Battleship")       -- its ammunition and influence
+-- and the Agincourt's training costs the Royal Battleship's (its own: 100 wood, to 250 wood and 250 gold)
+for _, field in ipairs({ "cost2", "cost3", "cost4", "cost5", "cost6", "build_time" }) do
+    technology "(Agincourt)" { [field] = technology "s09 Victory"[field] }
+end
 
 -- The civilizations the units above need and the game lacks. The first declaration of a civilization wins (the
 -- game's own, then the mods in load order), so a mod that loads earlier and has one keeps its own. Each is a set of
