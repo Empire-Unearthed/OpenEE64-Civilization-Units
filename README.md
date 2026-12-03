@@ -35,7 +35,7 @@ unchanged.
 Each unique unit has the same hit points, attack, range, speed and armor as the unit it replaces. Where one differed a little in the
 game's data (the German Machine Gunner's gun armor, the P-38's speed, the FW190's turning, the MiG-15's and F-86's hit points and turning, the ME110's hit points, the planes' and the
 Agincourt's counters, the Agincourt's cost), the mod gives it every gameplay stat of the unit it replaces (`stats_of`, and the Agincourt's costs by `costs_of`), keeping their own name, look, sounds and projectile.
-Needs OpenEE64 x64-mods from 4b75ff567.
+Needs OpenEE64 1.0.3 or later.
 
 ## Civilizations added
 
@@ -58,8 +58,6 @@ drop out, leaving 69 points of base picks.
 The Engineer (xSP10 Engineer) and the Barbed Wire and Pillbox it builds are hidden in the game's data unless a
 scenario shows them; the mod shows them for every civilization. The Engineer trains at the barracks, in the slot to
 the right of the Flamethrower.
-
-Needs OpenEE64 x64-mods from daa64bb8b.
 
 ## Upgrade lines
 
@@ -88,5 +86,4 @@ pairs, by their names in the units table. A premade civilization carries its fil
 ee.civilization("My Civ"):tag("germany")
 ```
 
-Needs OpenEE64's civilization tags and traits (`ee.trait`, `replace_unit`), on the x64-mods branch from commit
-61ba3c3e4.
+Needs OpenEE64's civilization tags and traits (`ee.trait`, `replace_unit`).
