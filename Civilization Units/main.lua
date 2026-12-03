@@ -37,57 +37,19 @@ local UNIQUE_UNITS = {
     { 'x07 Ashikagu Arquebus',            'Inf07 - Arquebus',             { "japan" } },
 }
 
--- copy_stats(to, from): the unit to gets every gameplay stat of the unit from, and keeps its own name, look, sounds,
--- effects, technology and unit type. A stat either unit lacks is skipped and logged.
-local STATS = {
-    "hit_points", "attack", "range", "min_range", "reload_time", "line_of_sight", "target_search_interval",
-    "max_velocity", "acceleration", "angular_acceleration", "max_angular_velocity", "turret_max_angular_velocity",
-    "slope_speed_penalty", "firing_arc", "fires_while_moving", "fires_broadside", "shoots_high", "can_attack_ground",
-    "can_fire_over_walls", "missile_delay_time", "has_special_attack", "friendly_damage_factor",
-    "area_effect", "area_effect_template0", "area_effect_template1", "area_effect_template2", "area_effect_template3",
-    "pierce_armor", "shock_armor", "gun_armor", "arrow_armor", "laser_armor", "missile_armor",
-    "can_upgrade_area_effect", "can_upgrade_arrow_armor", "can_upgrade_gun_armor", "can_upgrade_laser_armor",
-    "can_upgrade_missile_armor", "can_upgrade_pierce_armor", "can_upgrade_range", "can_upgrade_repair",
-    "can_upgrade_shock_armor", "upgrade_table_index",
-    "flight_time", "cruise_altitude", "ammunition", "uses_ammunition", "ammo_type",
-    "conversion_resistance", "regeneration", "heal_delay", "heal_range", "heal_threshold", "healing_points",
-    "counter_kind1", "counter_kind2", "counter_kind3", "family", "category",
-    "transport_capacity", "transport_size", "garrison_capacity", "pop_limit_bonus", "work_rate",
-    "influence", "power", "power_regeneration", "leadership",
-    -- what it hits with: weapon picks the target's armor and a weapon-to-weapon factor; ammo_type is its column in
-    -- the to-hit table (how hard it hits each kind of target). Both gameplay, not looks (projectile_type is the look).
-    "weapon", "garrison_technology", "behavior",
-    "command0", "command1", "command2", "command3", "command4", "command5", "command6", "command7", "command8",
-    "can_fly", "can_garrison", "can_disband", "can_cross_forest", "can_move_on_land", "can_move_on_shallow_water",
-    "can_move_on_deep_water", "can_move_on_cliffs", "can_move_on_mud", "can_move_on_pavement", "can_move_on_rock",
-    "can_move_on_rough_grass", "can_move_on_sand", "can_move_in_space",
-    "can_enter_air_transports", "can_enter_airports", "can_enter_carriers", "can_enter_fortresses",
-    "can_enter_land_transports", "can_enter_sea_transports",
-    "is_attack_unit", "is_defense_unit", "is_melee",
-}
-local function copy_stats(to, from)
-    local skipped = {}
-    for _, field in ipairs(STATS) do
-        local ok = pcall(function() unit(to) { [field] = unit(from)[field] } end)
-        if not ok then skipped[#skipped + 1] = field end
-    end
-    ee.log(to .. " has the stats of " .. from .. (#skipped > 0 and ("; skipped: " .. table.concat(skipped, ", ")) or ""))
-end
-
--- Unique units whose stats differ a little from the unit they replace: made the same
-copy_stats("x10 German Machine Gunner", "Inf10 - Machine Gun")   -- gun armor 8 to 9
-copy_stats("x11 P38", "a Strafe Fighter11 ME262")                -- speed 1.10 to 1.05
-copy_stats("x11a F-86 Sabre", "a Fighter11 P51")                 -- its speed, turning, ammunition and counters
-copy_stats("x11 ME110", "a Bomber 11 B-17")                   -- its hit points and command
-copy_stats("x11a MiG-15", "a Fighter11 P51")                    -- hit points, turning and counters
-copy_stats("x a10 Albatros D.V.", "a Fighter10 Sopwith Camel F.1")   -- (the same already)
-copy_stats("x11 FW190", "a Fighter11 Spitfire")                      -- its turning and counters
-copy_stats("x10a Sopwith Triplane", "a Strafe Fighter10 Fokker DR.1") -- its counters
-copy_stats("x09 Agincourt Battleship", "s09 Royal Battleship")       -- its ammunition and influence
+-- Unique units whose stats differ a little from the unit they replace: given every gameplay stat of it (stats_of),
+-- keeping their own name, look, sounds, projectile, technology and unit type
+unit "x10 German Machine Gunner"   { stats_of = "Inf10 - Machine Gun" }            -- gun armor 8 to 9
+unit "x11 P38"                     { stats_of = "a Strafe Fighter11 ME262" }       -- speed 1.10 to 1.05
+unit "x11a F-86 Sabre"             { stats_of = "a Fighter11 P51" }                -- speed, turning, ammunition, counters
+unit "x11 ME110"                   { stats_of = "a Bomber 11 B-17" }               -- hit points and command
+unit "x11a MiG-15"                 { stats_of = "a Fighter11 P51" }                -- hit points, turning and counters
+unit "x a10 Albatros D.V."         { stats_of = "a Fighter10 Sopwith Camel F.1" }  -- (the same already)
+unit "x11 FW190"                   { stats_of = "a Fighter11 Spitfire" }           -- turning and counters
+unit "x10a Sopwith Triplane"       { stats_of = "a Strafe Fighter10 Fokker DR.1" } -- counters
+unit "x09 Agincourt Battleship"    { stats_of = "s09 Royal Battleship" }           -- ammunition and influence
 -- and the Agincourt's training costs the Royal Battleship's (its own: 100 wood, to 250 wood and 250 gold)
-for _, field in ipairs({ "cost2", "cost3", "cost4", "cost5", "cost6", "build_time" }) do
-    technology "(Agincourt)" { [field] = technology "s09 Victory"[field] }
-end
+technology "(Agincourt)" { costs_of = "s09 Victory" }
 
 -- The civilizations the units above need and the game lacks. The first declaration of a civilization wins (the
 -- game's own, then the mods in load order), so a mod that loads earlier and has one keeps its own. Each is a set of

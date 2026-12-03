@@ -34,7 +34,8 @@ unchanged.
 
 Each unique unit has the same hit points, attack, range, speed and armor as the unit it replaces. Where one differed a little in the
 game's data (the German Machine Gunner's gun armor, the P-38's speed, the FW190's turning, the MiG-15's and F-86's hit points and turning, the ME110's hit points, the planes' and the
-Agincourt's counters, the Agincourt's cost), the mod gives it every gameplay stat of the unit it replaces (`copy_stats` in main.lua), keeping their own name, look and sounds.
+Agincourt's counters, the Agincourt's cost), the mod gives it every gameplay stat of the unit it replaces (`stats_of`, and the Agincourt's costs by `costs_of`), keeping their own name, look, sounds and projectile.
+Needs OpenEE64 x64-mods from 4b75ff567.
 
 ## Civilizations added
 
