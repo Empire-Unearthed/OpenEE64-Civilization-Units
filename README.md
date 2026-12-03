@@ -24,7 +24,8 @@ unchanged.
 | Japan                         | Samurai               | Long Sword           |
 | Japan                         | Ashikagu Arquebus     | Arquebus             |
 
-Each unique unit has the same stats as the unit it replaces.
+Each unique unit has the same hit points, attack, range, speed and armor as the unit it replaces, except the German
+Machine Gunner, whose gun armor is 8 to the Machine Gun's 9.
 
 ## Civilizations added
 
