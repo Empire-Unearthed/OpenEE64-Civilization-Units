@@ -21,7 +21,7 @@ local UNIQUE_UNITS = {
     { 'x10a Sopwith Triplane',            'a Strafe Fighter10 Fokker DR.1', { "great_britain", "england", "france" } },
     { 'x09 Agincourt Battleship',         's09 Royal Battleship',         { "great_britain", "england", "ottoman_empire" } },
     { 'x11a F-86 Sabre',                  'a Fighter11 P51',              { "germany", "spain", "italy", "kingdom_of_italy", "great_britain", "england", "ottoman_empire" } },
-    { 'x11 ME110',                        'a Bomber 11 B-17',             { "kingdom_of_italy" } },
+    { 'x11 ME110',                        'a Bomber 11 B-17',             { "kingdom_of_italy", "italy", "germany" } },
     { 'x04 Royal Guard',                  'Inf04 - Short Sword',          { "classical_greece" } },
     { 'x04 Companion Cavalry',            'Cav04 - Bronze Spear Cavalry', { "classical_greece" } },
     { 'x07 Spanish Infantry',             'Inf08 - Halberdier',           { "spain" } },

@@ -15,7 +15,7 @@ unchanged.
 | Germany, Austria              | Albatros D.V. Fighter | Sopwith Fighter (Camel) |
 | Germany, Ottoman Empire, France | FW190 Fighter       | Spitfire Fighter     |
 | Germany, Spain, Italy, Kingdom of Italy, Great Britain, England, Ottoman Empire | F-86 Sabre Fighter | P51 Fighter |
-| Kingdom of Italy              | ME110                 | B-17 Bomber          |
+| Kingdom of Italy, Italy, Germany | ME110              | B-17 Bomber          |
 | Great Britain, England, France | Sopwith Triplane     | Fokker Fighter/Bomber |
 | Great Britain, England, Ottoman Empire | Battleship - Agincourt | Battleship - Royal |
 | Classical Greece              | Royal Guard           | Short Sword          |
