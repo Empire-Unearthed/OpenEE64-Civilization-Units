@@ -3,4 +3,3 @@ persian_empire = Persian Empire
 moors = Moors
 inca = Inca
 unit_p_38_lightning = P-38 Lightning Fighter/Bomber
-unit_mi_g_15_fighter = MiG-15 Fighter/Bomber

@@ -14,9 +14,7 @@ local UNIQUE_UNITS = {
     { 'x09 British Infantry',             'Inf09 - Grenadier',            { "great_britain", "england" } },
     { 'x10 German Machine Gunner',        'Inf10 - Machine Gun',          { "germany" } },
     { 'x10 German Infantry',              'Inf11 - Marine',               { "germany" } },
-    { 'x11 P38',                          'a Strafe Fighter11 ME262',     { "united_states", "china" } },
-    { 'x11a MiG-15',                      'a Strafe Fighter11 ME262',     { "russia", "novaya_russia" } },
-    { 'x a10 Albatros D.V.',              'a Fighter10 Sopwith Camel F.1', { "germany" } },
+    { 'x11 P38',                          'a Strafe Fighter11 ME262',     { "united_states", "china" } },    { 'x a10 Albatros D.V.',              'a Fighter10 Sopwith Camel F.1', { "germany" } },
     { 'x11 FW190',                        'a Fighter11 Spitfire',         { "germany" } },
     { 'x10a Sopwith Triplane',            'a Strafe Fighter10 Fokker DR.1', { "great_britain", "england" } },
     { 'x09 Agincourt Battleship',         's09 Royal Battleship',         { "great_britain", "england" } },
@@ -75,7 +73,6 @@ end
 -- Unique units whose stats differ a little from the unit they replace: made the same
 copy_stats("x10 German Machine Gunner", "Inf10 - Machine Gun")   -- gun armor 8 to 9
 copy_stats("x11 P38", "a Strafe Fighter11 ME262")                -- speed 1.10 to 1.05
-copy_stats("x11a MiG-15", "a Strafe Fighter11 ME262")            -- a fighter in the data: made a fighter/bomber
 copy_stats("x a10 Albatros D.V.", "a Fighter10 Sopwith Camel F.1")   -- (the same already)
 copy_stats("x11 FW190", "a Fighter11 Spitfire")                      -- its turning and counters
 copy_stats("x10a Sopwith Triplane", "a Strafe Fighter10 Fokker DR.1") -- its counters
