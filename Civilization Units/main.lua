@@ -54,6 +54,8 @@ ee.add_civilization("Japan", {
         { "Civ - General", "civ_bonus_pop_cap" },
         { "Special Powers", "cyber_ninja" },
     },
+    -- computer players pick it where they pick Novaya Russia: Digital to Nano
+    computers = { from = ee.epochs.atomic_modern.next, to = ee.epochs.atomic_modern.next.next },
 })
 
 for _, u in ipairs(UNIQUE_UNITS) do
