@@ -4,10 +4,8 @@
 --
 -- Each entry is a unique unit, the regular unit it replaces (both by their names in the units table) and the
 -- civilization tags that get it. A premade civilization carries its file name as a tag ("great_britain", "germany",
--- ...). A custom civilization can take a civilization's units by carrying its tag:
+-- "persian_empire", ...). A custom civilization can take a civilization's units by carrying its tag:
 --     ee.civilization("My Civ"):tag("germany")
--- Tags no premade civilization has yet (persia, moors, inca; japan without Art of Conquest) are there for the
--- civilizations that carry them.
 --
 -- Each unique unit has the same stats as the unit it replaces.
 
@@ -23,7 +21,7 @@ local UNIQUE_UNITS = {
     { 'x06 Housecarl',                    'Inf06 - LongSword',            { "england", "great_britain" } },
     { 'x04 Chinese Pikeman',              'Inf04 - Phalanx',              { "china" } },
     { 'x13 Black Robe',                   'Inf14 - Guardian',             { "russia", "novaya_russia" } },
-    { 'x04 Persian Infantry "Immortal"',  'Inf04 - Phalanx',              { "persia" } },
+    { 'x04 Persian Infantry "Immortal"',  'Inf04 - Phalanx',              { "persian_empire" } },
     { 'x05 Moorish Infantry',             'Inf06 - LongSword',            { "moors" } },
     { 'x05 Moorish Cavalry',              'Cav05 - Cataphract',           { "moors" } },
     { 'x03 Incan Warrior',                'Arch02 - Slinger',             { "inca" } },
@@ -31,9 +29,14 @@ local UNIQUE_UNITS = {
     { 'x07 Ashikagu Arquebus',            'Inf07 - Arquebus',             { "japan" } },
 }
 
+-- The civilizations the units above need and the game lacks. The first declaration of a civilization wins (the
+-- game's own, then the mods in load order), so a mod that loads earlier and has one keeps its own. Each is a set of
+-- Civilization Builder picks, { category, level }, as Mods\mods.log lists them; era is its group in the list.
+local E = ee.epochs
+
 -- Japan, for its Samurai and Ashikagu Arquebus: Art of Conquest's Japan, declared exactly as Art of Conquest declares
--- it. The first declaration wins, so with Art of Conquest on (it loads first) its own Japan stands and this one is
--- skipped. Without it, the Spaceships, Space Fighters and Special Powers picks have no category and drop out.
+-- it. With Art of Conquest on (it loads first) its own Japan stands and this one is skipped. Without it, the
+-- Spaceships, Space Fighters and Special Powers picks have no category and drop out.
 ee.add_civilization("Japan", {
     name = "japan",
     era  = "digital_age_to_nano_age",
@@ -54,17 +57,81 @@ ee.add_civilization("Japan", {
         { "Civ - General", "civ_bonus_pop_cap" },
         { "Special Powers", "cyber_ninja" },
     },
-    -- computer players pick it where they pick Novaya Russia: Digital to Nano
-    computers = { from = ee.epochs.atomic_modern.next, to = ee.epochs.atomic_modern.next.next },
+    -- computer players pick it where they pick Novaya Russia
+    computers = { from = E.digital, to = E.nano },
+})
+
+-- The Persian Empire (the Achaemenids): the Immortals' spearmen, archers and horse archers, the Royal Road, the
+-- wealth and tribute of the satrapies, Persepolis, and a tolerant empire of many faiths under the Magi.
+ee.add_civilization("Persian Empire", {
+    name = "persian_empire",
+    era  = "prehistoric_to_dark_ages",
+    upgrades = {
+        { "Infantry - Spear (Melee)", "civ_bonus_hit_points" },
+        { "Infantry - Spear (Melee)", "civ_bonus_armor" },
+        { "Archers - Foot", "civ_bonus_attack" },
+        { "Archers - Foot", "civ_bonus_range" },
+        { "Cavalry - Ranged", "civ_bonus_speed" },
+        { "Cavalry - Sword", "civ_bonus_hit_points" },
+        { "Civ - Citizens", "civ_bonus_speed" },
+        { "Civ - Economy", "farming" },
+        { "Civ - Economy", "gold_mining" },
+        { "Civ - Bldgs, Walls, Towers", "build_time_decrease" },
+        { "Civ - General", "conversion_resistance" },
+        { "Religion - Priests", "civ_bonus_range" },
+    },
+    computers = { from = E.bronze, to = E.dark },
+})
+
+-- The Moors (al-Andalus and the Maghreb): swordsmen and fast Berber cavalry, the gold of the Saharan trade, the
+-- irrigated farms of al-Andalus, the Alhambra's walls, the corsairs of the straits, and a faith held fast.
+ee.add_civilization("Moors", {
+    name = "moors",
+    era  = "middle_ages_to_industrial_age",
+    upgrades = {
+        { "Infantry - Sword", "civ_bonus_attack" },
+        { "Infantry - Sword", "civ_bonus_speed" },
+        { "Cavalry - Sword", "civ_bonus_attack" },
+        { "Cavalry - Sword", "civ_bonus_speed" },
+        { "Cavalry - Ranged", "civ_bonus_speed" },
+        { "Archers - Foot", "civ_bonus_range" },
+        { "Civ - Economy", "gold_mining" },
+        { "Civ - Economy", "farming" },
+        { "Civ - Bldgs, Walls, Towers", "civ_bonus_hit_points" },
+        { "Ships - Galleys, Transports, Subs", "civ_bonus_speed" },
+        { "Civ - General", "conversion_resistance" },
+    },
+    computers = { from = E.dark, to = E.renaissance },
+})
+
+-- The Inca: slingers and mace-armed warriors, the chasqui runners on the mountain roads, terraced farms, the finest
+-- stonework of the Americas (Sacsayhuaman), the gold of the Sun, and armies at home in the Andes.
+ee.add_civilization("Inca", {
+    name = "inca",
+    era  = "prehistoric_to_dark_ages",
+    upgrades = {
+        { "Archers - Foot", "civ_bonus_attack" },
+        { "Archers - Foot", "civ_bonus_hit_points" },
+        { "Infantry - Sword", "civ_bonus_armor" },
+        { "Infantry - Spear (Melee)", "civ_bonus_hit_points" },
+        { "Civ - Citizens", "civ_bonus_speed" },
+        { "Civ - Citizens", "civ_bonus_hit_points" },
+        { "Civ - Economy", "farming" },
+        { "Civ - Economy", "stone_mining" },
+        { "Civ - Economy", "gold_mining" },
+        { "Civ - Bldgs, Walls, Towers", "civ_bonus_hit_points" },
+        { "Civ - General", "mountain_combat_bonus" },
+    },
+    computers = { from = E.copper, to = E.dark },
 })
 
 -- Lines of upgrades, for every civilization. The upgrade shows in the slot above the old unit from its epoch on;
 -- researching it retires the old unit and turns every one of them into the new, which takes the old unit's slot and
--- hot key. Missile Trooper's stats are the Stinger Soldier's for now. Nano is the epoch after Digital.
+-- hot key. Missile Trooper's stats are the Stinger Soldier's for now.
 ee.upgrade_line("AA10 - Stinger Soldier", "x13 Missile Trooper",
-    { epoch = ee.epochs.digital.next, cost = { food = 115, gold = 115 } })
+    { epoch = E.nano, cost = { food = 115, gold = 115 } })
 -- and the Stinger Soldier is not trained from the Nano Age on, upgraded or not
-technology "AA10 - Stinger Soldier" { obsolete = ee.epochs.digital.next }
+technology "AA10 - Stinger Soldier" { obsolete = E.nano }
 
 for _, u in ipairs(UNIQUE_UNITS) do
     local unique, regular, tags = u[1], u[2], u[3]

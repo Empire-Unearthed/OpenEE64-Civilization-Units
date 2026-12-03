@@ -1,1 +1,4 @@
 japan = Japan
+persian_empire = Persian Empire
+moors = Moors
+inca = Inca

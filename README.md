@@ -17,15 +17,28 @@ unchanged.
 | England, Great Britain        | Housecarl             | Long Sword           |
 | China                         | Chinese Pikeman       | Phalanx              |
 | Russia, Novaya Russia         | Black Robe            | Guardian             |
-| `persia`                      | Immortal              | Phalanx              |
-| `moors`                       | Moorish Infantry      | Long Sword           |
-| `moors`                       | Moorish Cavalry       | Cataphract           |
-| `inca`                        | Incan Warrior         | Slinger              |
-| Japan (Art of Conquest)       | Samurai               | Long Sword           |
-| Japan (Art of Conquest)       | Ashikagu Arquebus     | Arquebus             |
+| Persian Empire                | Immortal              | Phalanx              |
+| Moors                         | Moorish Infantry      | Long Sword           |
+| Moors                         | Moorish Cavalry       | Cataphract           |
+| Inca                          | Incan Warrior         | Slinger              |
+| Japan                         | Samurai               | Long Sword           |
+| Japan                         | Ashikagu Arquebus     | Arquebus             |
 
-Each unique unit has the same stats as the unit it replaces. Persia, the Moors and the Inca have no premade
-civilization yet: their units go to a civilization that carries the tag. Japan is added as Art of Conquest declares it; with Art of Conquest on, its own Japan is used instead (needs OpenEE64 x64-mods from daa64bb8b).
+Each unique unit has the same stats as the unit it replaces.
+
+## Civilizations added
+
+The mod adds the civilizations its units need that the game lacks. The first declaration of a civilization wins
+(the game's own, then the mods in load order), so a mod that loads earlier and has one keeps its own.
+
+| Civilization   | List group                    | Computer players pick it | Strengths |
+|----------------|-------------------------------|--------------------------|-----------|
+| Persian Empire | Prehistoric to Dark Ages      | Bronze to Dark           | spearmen, archers, horse archers, citizens' speed, farming, gold, building time, conversion resistance, priests' range |
+| Moors          | Middle Ages to Industrial Age | Dark to Renaissance      | swordsmen, sword cavalry, horse archers, archers' range, gold, farming, walls and towers, galleys' speed, conversion resistance |
+| Inca           | Prehistoric to Dark Ages      | Copper to Dark           | archers (slingers), swordsmen's armor, spearmen, citizens, farming, stone, gold, walls and towers, mountain combat |
+| Japan          | Digital Age to Nano Age       | Digital to Nano          | Art of Conquest's Japan; with Art of Conquest on, its own is used |
+
+Needs OpenEE64 x64-mods from daa64bb8b.
 
 ## Upgrade lines
 
