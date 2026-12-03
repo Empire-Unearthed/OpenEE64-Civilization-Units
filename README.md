@@ -1,4 +1,4 @@
-# Civilization Units (OpenEE64 mod)
+﻿# Civilization Units (OpenEE64 mod)
 
 Civilizations train their own unique units in place of the regular ones, for
 [OpenEE64](https://github.com/Empire-Unearthed/OpenEE64). The unique unit takes the regular unit's button slot and
@@ -25,7 +25,7 @@ unchanged.
 | Japan (Art of Conquest)       | Ashikagu Arquebus     | Arquebus             |
 
 Each unique unit has the same stats as the unit it replaces. Persia, the Moors and the Inca have no premade
-civilization yet: their units go to a civilization that carries the tag. Japan is Art of Conquest's.
+civilization yet: their units go to a civilization that carries the tag. Japan is added as Art of Conquest declares it; with Art of Conquest on, its own Japan is used instead (needs OpenEE64 x64-mods from daa64bb8b).
 
 ## Install
 

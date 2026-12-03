@@ -31,6 +31,31 @@ local UNIQUE_UNITS = {
     { 'x07 Ashikagu Arquebus',            'Inf07 - Arquebus',             { "japan" } },
 }
 
+-- Japan, for its Samurai and Ashikagu Arquebus: Art of Conquest's Japan, declared exactly as Art of Conquest declares
+-- it. The first declaration wins, so with Art of Conquest on (it loads first) its own Japan stands and this one is
+-- skipped. Without it, the Spaceships, Space Fighters and Special Powers picks have no category and drop out.
+ee.add_civilization("Japan", {
+    name = "japan",
+    era  = "digital_age_to_nano_age",
+    upgrades = {
+        { "Spaceships", "cost_reduction" },
+        { "Spaceships", "build_time_decrease" },
+        { "Spaceships", "civ_bonus_speed" },
+        { "Mechs - Combat", "build_time_decrease" },
+        { "Mechs - Ultra", "cost_reduction" },
+        { "Civ - Citizens", "civ_bonus_speed" },
+        { "Civ - Economy", "iron_mining" },
+        { "Infantry - Ranged", "civ_bonus_speed" },
+        { "Infantry - Ranged", "civ_bonus_armor" },
+        { "Tanks", "civ_bonus_speed" },
+        { "Tanks", "build_time_decrease" },
+        { "Space Fighters", "civ_bonus_hit_points" },
+        { "Mechs - Combat", "cost_reduction" },
+        { "Civ - General", "civ_bonus_pop_cap" },
+        { "Special Powers", "cyber_ninja" },
+    },
+})
+
 for _, u in ipairs(UNIQUE_UNITS) do
     local unique, regular, tags = u[1], u[2], u[3]
     ee.trait(unique, { replace_unit = { regular, unique }, tags = tags })
