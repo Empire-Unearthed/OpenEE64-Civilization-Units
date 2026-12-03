@@ -64,7 +64,7 @@ ee.add_civilization("Japan", {
 ee.upgrade_line("AA10 - Stinger Soldier", "x13 Missile Trooper",
     { epoch = ee.epochs.digital.next, cost = { food = 115, gold = 115 } })
 -- and the Stinger Soldier is not trained from the Nano Age on, upgraded or not
-technology "AA10 - Stinger Soldier" { obsolete_epoch = ee.epochs.digital.next }
+technology "AA10 - Stinger Soldier" { obsolete = ee.epochs.digital.next }
 
 for _, u in ipairs(UNIQUE_UNITS) do
     local unique, regular, tags = u[1], u[2], u[3]
