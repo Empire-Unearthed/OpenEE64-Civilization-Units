@@ -31,12 +31,21 @@ Each unique unit has the same stats as the unit it replaces.
 The mod adds the civilizations its units need that the game lacks. The first declaration of a civilization wins
 (the game's own, then the mods in load order), so a mod that loads earlier and has one keeps its own.
 
-| Civilization   | List group                    | Computer players pick it | Strengths |
-|----------------|-------------------------------|--------------------------|-----------|
-| Persian Empire | Prehistoric to Dark Ages      | Bronze to Dark           | spearmen, archers, horse archers, citizens' speed, farming, gold, building time, conversion resistance, priests' range |
-| Moors          | Middle Ages to Industrial Age | Dark to Renaissance      | swordsmen, sword cavalry, horse archers, archers' range, gold, farming, walls and towers, galleys' speed, conversion resistance |
-| Inca           | Prehistoric to Dark Ages      | Copper to Dark           | archers (slingers), swordsmen's armor, spearmen, citizens, farming, stone, gold, walls and towers, mountain combat |
-| Japan          | Digital Age to Nano Age       | Digital to Nano          | Art of Conquest's Japan; with Art of Conquest on, its own is used |
+| Civilization   | List group                    | Computer players pick it | Points | Strengths |
+|----------------|-------------------------------|--------------------------|--------|-----------|
+| Persian Empire | Prehistoric to Dark Ages      | Bronze to Dark           | 100    | spearmen, archers, sword and horse-archer cavalry, citizens' speed, farming, gold, building time, conversion resistance, priests, siege, galleys |
+| Moors          | Middle Ages to Industrial Age | Dark to Renaissance      | 100    | swordsmen, sword cavalry, horse archers, archers' range, gold, farming, walls and towers, galleys, siege rate of fire, priests, citizens, conversion resistance |
+| Inca           | Prehistoric to Dark Ages      | Copper to Dark           | 100    | archers (slingers), swordsmen, spearmen, citizens, farming, stone, gold, walls and towers, priests, prophets, reed boats, mountain combat |
+| Japan          | Digital Age to Nano Age       | Digital to Nano          | 69*    | Art of Conquest's Japan; with Art of Conquest on, its own is used |
+
+Points are Civilization Builder points by the game's own costs; the base game's budget is 100. *Japan is Art of
+Conquest's own and is kept as it is: without Art of Conquest its Spaceships, Space Fighters and Special Powers picks
+drop out, leaving 69 points of base picks.
+
+## The Engineer
+
+The Engineer (xSP10 Engineer) and the Barbed Wire and Pillbox it builds are hidden in the game's data unless a
+scenario shows them; the mod shows them for every civilization.
 
 Needs OpenEE64 x64-mods from daa64bb8b.
 

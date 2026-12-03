@@ -79,6 +79,11 @@ ee.add_civilization("Persian Empire", {
         { "Civ - Bldgs, Walls, Towers", "build_time_decrease" },
         { "Civ - General", "conversion_resistance" },
         { "Religion - Priests", "civ_bonus_range" },
+        { "Infantry - Spear (Melee)", "civ_bonus_attack" },
+        { "Cavalry - Sword", "civ_bonus_speed" },
+        { "Siege Weapons", "civ_bonus_hit_points" },
+        { "Ships - Galleys, Transports, Subs", "civ_bonus_hit_points" },
+        { "Religion - Priests", "civ_bonus_hit_points" },
     },
     computers = { from = E.bronze, to = E.dark },
 })
@@ -100,6 +105,11 @@ ee.add_civilization("Moors", {
         { "Civ - Bldgs, Walls, Towers", "civ_bonus_hit_points" },
         { "Ships - Galleys, Transports, Subs", "civ_bonus_speed" },
         { "Civ - General", "conversion_resistance" },
+        { "Ships - Galleys, Transports, Subs", "civ_bonus_attack" },
+        { "Cavalry - Ranged", "civ_bonus_attack" },
+        { "Siege Weapons", "rate_of_fire" },
+        { "Religion - Priests", "civ_bonus_range" },
+        { "Civ - Citizens", "civ_bonus_hit_points" },
     },
     computers = { from = E.dark, to = E.renaissance },
 })
@@ -121,9 +131,19 @@ ee.add_civilization("Inca", {
         { "Civ - Economy", "gold_mining" },
         { "Civ - Bldgs, Walls, Towers", "civ_bonus_hit_points" },
         { "Civ - General", "mountain_combat_bonus" },
+        { "Infantry - Sword", "civ_bonus_hit_points" },
+        { "Religion - Priests", "civ_bonus_hit_points" },
+        { "Religion - Prophets", "civ_bonus_hit_points" },
+        { "Ships - Galleys, Transports, Subs", "build_time_decrease" },
     },
     computers = { from = E.copper, to = E.dark },
 })
+
+-- The Engineer, for every civilization: its technology and the Barbed Wire and Pillbox it builds, hidden in the game's
+-- data unless a scenario shows them, shown.
+technology "b Barb Wire"    { obsoleted_by_default = false }   -- 10011
+technology "xSP10 Engineer" { obsoleted_by_default = false }   -- 10016
+technology "x Pillbox"      { obsoleted_by_default = false }   -- 10019
 
 -- Lines of upgrades, for every civilization. The upgrade shows in the slot above the old unit from its epoch on;
 -- researching it retires the old unit and turns every one of them into the new, which takes the old unit's slot and
