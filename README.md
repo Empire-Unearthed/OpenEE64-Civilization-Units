@@ -1,4 +1,4 @@
-﻿# Civilization Units (OpenEE64 mod)
+# Civilization Units (OpenEE64 mod)
 
 Civilizations train their own unique units in place of the regular ones, for
 [OpenEE64](https://github.com/Empire-Unearthed/OpenEE64). The unique unit takes the regular unit's button slot and
@@ -33,11 +33,11 @@ For every civilization:
 
 | Old unit       | New unit        | Upgrade from | Cost               |
 |----------------|-----------------|--------------|--------------------|
-| Stinger Soldier| Missile Trooper | Digital Age  | 115 food, 115 gold |
+| Stinger Soldier| Missile Trooper | Nano Age     | 115 food, 115 gold |
 
 The upgrade shows in the slot above the Stinger Soldier; researching it turns every Stinger Soldier into a Missile
-Trooper, which then trains in the Stinger's slot through the Nano Age. The Stinger Soldier is not trained from the
-Digital Age on. (Missile Trooper's stats are the Stinger's for now.)
+Trooper, which then trains in the Stinger's slot from then on (into the Space Age with Art of Conquest). The Stinger
+Soldier is not trained from the Nano Age on. (Missile Trooper's stats are the Stinger's for now.)
 
 ## Install
 
