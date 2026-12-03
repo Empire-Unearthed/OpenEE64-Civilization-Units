@@ -10,12 +10,14 @@ unchanged.
 | Great Britain, England        | British Infantry      | Grenadier            |
 | Germany                       | German Machine Gunner | Machine Gun          |
 | Germany                       | German Infantry       | Marine               |
-| United States, China          | P-38 Lightning Fighter/Bomber | ME262 Fighter/Bomber |
+| United States, China, France, Italy, Kingdom of Italy | P-38 Lightning Fighter/Bomber | ME262 Fighter/Bomber |
 | Russia, Novaya Russia, China  | MiG-15 Fighter        | P51 Fighter          |
-| Germany                       | Albatros D.V. Fighter | Sopwith Fighter (Camel) |
-| Germany                       | FW190 Fighter         | Spitfire Fighter     |
-| Great Britain, England        | Sopwith Triplane      | Fokker Fighter/Bomber |
-| Great Britain, England        | Battleship - Agincourt | Battleship - Royal  |
+| Germany, Austria              | Albatros D.V. Fighter | Sopwith Fighter (Camel) |
+| Germany, Ottoman Empire, France | FW190 Fighter       | Spitfire Fighter     |
+| Germany, Spain, Italy, Kingdom of Italy, Great Britain, England, Ottoman Empire | F-86 Sabre Fighter | P51 Fighter |
+| Kingdom of Italy              | ME110                 | B-17 Bomber          |
+| Great Britain, England, France | Sopwith Triplane     | Fokker Fighter/Bomber |
+| Great Britain, England, Ottoman Empire | Battleship - Agincourt | Battleship - Royal |
 | Classical Greece              | Royal Guard           | Short Sword          |
 | Classical Greece              | Companion Cavalry     | Bronze Spear Cavalry |
 | Spain                         | Spanish Infantry      | Halberdier           |
@@ -31,7 +33,7 @@ unchanged.
 | Japan                         | Ashikagu Arquebus     | Arquebus             |
 
 Each unique unit has the same hit points, attack, range, speed and armor as the unit it replaces. Where one differed a little in the
-game's data (the German Machine Gunner's gun armor, the P-38's speed, the FW190's turning, the MiG-15's hit points and turning, the planes' and the
+game's data (the German Machine Gunner's gun armor, the P-38's speed, the FW190's turning, the MiG-15's and F-86's hit points and turning, the ME110's hit points, the planes' and the
 Agincourt's counters, the Agincourt's cost), the mod gives it every gameplay stat of the unit it replaces (`copy_stats` in main.lua), keeping their own name, look and sounds.
 
 ## Civilizations added

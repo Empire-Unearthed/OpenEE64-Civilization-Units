@@ -14,11 +14,14 @@ local UNIQUE_UNITS = {
     { 'x09 British Infantry',             'Inf09 - Grenadier',            { "great_britain", "england" } },
     { 'x10 German Machine Gunner',        'Inf10 - Machine Gun',          { "germany" } },
     { 'x10 German Infantry',              'Inf11 - Marine',               { "germany" } },
-    { 'x11 P38',                          'a Strafe Fighter11 ME262',     { "united_states", "china" } },
-    { 'x11a MiG-15',                      'a Fighter11 P51',              { "russia", "novaya_russia", "china" } },    { 'x a10 Albatros D.V.',              'a Fighter10 Sopwith Camel F.1', { "germany" } },
-    { 'x11 FW190',                        'a Fighter11 Spitfire',         { "germany" } },
-    { 'x10a Sopwith Triplane',            'a Strafe Fighter10 Fokker DR.1', { "great_britain", "england" } },
-    { 'x09 Agincourt Battleship',         's09 Royal Battleship',         { "great_britain", "england" } },
+    { 'x11 P38',                          'a Strafe Fighter11 ME262',     { "united_states", "china", "france", "italy", "kingdom_of_italy" } },
+    { 'x11a MiG-15',                      'a Fighter11 P51',              { "russia", "novaya_russia", "china" } },
+    { 'x a10 Albatros D.V.',              'a Fighter10 Sopwith Camel F.1', { "germany", "austria" } },
+    { 'x11 FW190',                        'a Fighter11 Spitfire',         { "germany", "ottoman_empire", "france" } },
+    { 'x10a Sopwith Triplane',            'a Strafe Fighter10 Fokker DR.1', { "great_britain", "england", "france" } },
+    { 'x09 Agincourt Battleship',         's09 Royal Battleship',         { "great_britain", "england", "ottoman_empire" } },
+    { 'x11a F-86 Sabre',                  'a Fighter11 P51',              { "germany", "spain", "italy", "kingdom_of_italy", "great_britain", "england", "ottoman_empire" } },
+    { 'x11 ME110',                        'a Bomber 11 B-17',             { "kingdom_of_italy" } },
     { 'x04 Royal Guard',                  'Inf04 - Short Sword',          { "classical_greece" } },
     { 'x04 Companion Cavalry',            'Cav04 - Bronze Spear Cavalry', { "classical_greece" } },
     { 'x07 Spanish Infantry',             'Inf08 - Halberdier',           { "spain" } },
@@ -74,6 +77,8 @@ end
 -- Unique units whose stats differ a little from the unit they replace: made the same
 copy_stats("x10 German Machine Gunner", "Inf10 - Machine Gun")   -- gun armor 8 to 9
 copy_stats("x11 P38", "a Strafe Fighter11 ME262")                -- speed 1.10 to 1.05
+copy_stats("x11a F-86 Sabre", "a Fighter11 P51")                 -- its speed, turning, ammunition and counters
+copy_stats("x11 ME110", "a Bomber 11 B-17")                   -- its hit points and command
 copy_stats("x11a MiG-15", "a Fighter11 P51")                    -- hit points, turning and counters
 copy_stats("x a10 Albatros D.V.", "a Fighter10 Sopwith Camel F.1")   -- (the same already)
 copy_stats("x11 FW190", "a Fighter11 Spitfire")                      -- its turning and counters
