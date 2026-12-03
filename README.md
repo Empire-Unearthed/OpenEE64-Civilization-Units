@@ -27,6 +27,18 @@ unchanged.
 Each unique unit has the same stats as the unit it replaces. Persia, the Moors and the Inca have no premade
 civilization yet: their units go to a civilization that carries the tag. Japan is added as Art of Conquest declares it; with Art of Conquest on, its own Japan is used instead (needs OpenEE64 x64-mods from daa64bb8b).
 
+## Upgrade lines
+
+For every civilization:
+
+| Old unit       | New unit        | Upgrade from | Cost               |
+|----------------|-----------------|--------------|--------------------|
+| Stinger Soldier| Missile Trooper | Digital Age  | 115 food, 115 gold |
+
+The upgrade shows in the slot above the Stinger Soldier; researching it turns every Stinger Soldier into a Missile
+Trooper, which then trains in the Stinger's slot through the Nano Age. The Stinger Soldier is not trained from the
+Digital Age on. (Missile Trooper's stats are the Stinger's for now.)
+
 ## Install
 
 Copy the `Civilization Units` folder into OpenEE64's `Mods` folder. It is a `simulation` mod, on by default, so every

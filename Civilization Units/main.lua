@@ -58,6 +58,14 @@ ee.add_civilization("Japan", {
     computers = { from = ee.epochs.atomic_modern.next, to = ee.epochs.atomic_modern.next.next },
 })
 
+-- Lines of upgrades, for every civilization. The upgrade shows in the slot above the old unit from its epoch on;
+-- researching it retires the old unit and turns every one of them into the new, which takes the old unit's slot and
+-- hot key. Missile Trooper's stats are the Stinger Soldier's for now.
+ee.upgrade_line("AA10 - Stinger Soldier", "x13 Missile Trooper",
+    { epoch = ee.epochs.digital, cost = { food = 115, gold = 115 } })
+-- and the Stinger Soldier is not trained from the Digital Age on, upgraded or not
+technology "AA10 - Stinger Soldier" { obsolete_epoch = ee.epochs.digital }
+
 for _, u in ipairs(UNIQUE_UNITS) do
     local unique, regular, tags = u[1], u[2], u[3]
     ee.trait(unique, { replace_unit = { regular, unique }, tags = tags })
