@@ -7,7 +7,7 @@ unchanged.
 
 | Civilization (tag)            | Unique unit           | Replaces             |
 |-------------------------------|-----------------------|----------------------|
-| Great Britain                 | British Infantry      | Grenadier            |
+| Great Britain, England        | British Infantry      | Grenadier            |
 | Germany                       | German Machine Gunner | Machine Gun          |
 | Germany                       | German Infantry       | Marine               |
 | Classical Greece              | Royal Guard           | Short Sword          |

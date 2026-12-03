@@ -13,7 +13,7 @@
 
 local UNIQUE_UNITS = {
     -- unique unit                        replaces                        tags
-    { 'x09 British Infantry',             'Inf09 - Grenadier',            { "great_britain" } },
+    { 'x09 British Infantry',             'Inf09 - Grenadier',            { "great_britain", "england" } },
     { 'x10 German Machine Gunner',        'Inf10 - Machine Gun',          { "germany" } },
     { 'x10 German Infantry',              'Inf11 - Marine',               { "germany" } },
     { 'x04 Royal Guard',                  'Inf04 - Short Sword',          { "classical_greece" } },
