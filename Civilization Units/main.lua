@@ -51,6 +51,16 @@ local STATS = {
     "counter_kind1", "counter_kind2", "counter_kind3", "family", "category",
     "transport_capacity", "transport_size", "garrison_capacity", "pop_limit_bonus", "work_rate",
     "influence", "power", "power_regeneration", "leadership",
+    -- what it hits with: weapon picks the target's armor and a weapon-to-weapon factor; ammo_type is its column in
+    -- the to-hit table (how hard it hits each kind of target). Both gameplay, not looks (projectile_type is the look).
+    "weapon", "garrison_technology", "behavior",
+    "command0", "command1", "command2", "command3", "command4", "command5", "command6", "command7", "command8",
+    "can_fly", "can_garrison", "can_disband", "can_cross_forest", "can_move_on_land", "can_move_on_shallow_water",
+    "can_move_on_deep_water", "can_move_on_cliffs", "can_move_on_mud", "can_move_on_pavement", "can_move_on_rock",
+    "can_move_on_rough_grass", "can_move_on_sand", "can_move_in_space",
+    "can_enter_air_transports", "can_enter_airports", "can_enter_carriers", "can_enter_fortresses",
+    "can_enter_land_transports", "can_enter_sea_transports",
+    "is_attack_unit", "is_defense_unit", "is_melee",
 }
 local function copy_stats(to, from)
     local skipped = {}
