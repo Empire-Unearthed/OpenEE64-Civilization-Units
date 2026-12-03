@@ -5,13 +5,27 @@ Civilizations train their own unique units in place of the regular ones, for
 hot key. Upgrades into and out of the regular unit lead into and out of the unique one. Other civilizations are
 unchanged.
 
-| Civilization  | Unique unit           | Replaces    | Age            |
-|---------------|-----------------------|-------------|----------------|
-| Great Britain | British Infantry      | Grenadier   | Industrial     |
-| Germany       | German Machine Gunner | Machine Gun | Atomic WW1     |
-| Germany       | German Infantry       | Marine      | Atomic WW2     |
+| Civilization (tag)            | Unique unit           | Replaces             |
+|-------------------------------|-----------------------|----------------------|
+| Great Britain                 | British Infantry      | Grenadier            |
+| Germany                       | German Machine Gunner | Machine Gun          |
+| Germany                       | German Infantry       | Marine               |
+| Classical Greece              | Royal Guard           | Short Sword          |
+| Classical Greece              | Companion Cavalry     | Bronze Spear Cavalry |
+| Spain                         | Spanish Infantry      | Halberdier           |
+| Spain                         | Spanish Cavalryman    | Carabineers          |
+| England                       | Housecarl             | Long Sword           |
+| China                         | Chinese Pikeman       | Phalanx              |
+| Russia, Novaya Russia         | Black Robe            | Guardian             |
+| `persia`                      | Immortal              | Phalanx              |
+| `moors`                       | Moorish Infantry      | Long Sword           |
+| `moors`                       | Moorish Cavalry       | Cataphract           |
+| `inca`                        | Incan Warrior         | Slinger              |
+| Japan (Art of Conquest)       | Samurai               | Long Sword           |
+| Japan (Art of Conquest)       | Ashikagu Arquebus     | Arquebus             |
 
-Each unique unit has the same stats as the unit it replaces.
+Each unique unit has the same stats as the unit it replaces. Persia, the Moors and the Inca have no premade
+civilization yet: their units go to a civilization that carries the tag. Japan is Art of Conquest's.
 
 ## Install
 
