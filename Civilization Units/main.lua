@@ -204,6 +204,9 @@ ee.add_civilization("Inca", {
 technology "b Barb Wire"    { obsoleted_by_default = false }   -- 10011
 technology "xSP10 Engineer" { obsoleted_by_default = false }   -- 10016
 technology "x Pillbox"      { obsoleted_by_default = false }   -- 10019
+-- Its barracks button, in the slot right of the Flamethrower's (9) on the bottom row; the game has it at 44, with the
+-- scenario units, out of the barracks panel's sight.
+button "Engineer" { position = 10 }
 
 -- Lines of upgrades, for every civilization. The upgrade shows in the slot above the old unit from its epoch on;
 -- researching it retires the old unit and turns every one of them into the new, which takes the old unit's slot and

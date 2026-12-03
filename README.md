@@ -55,7 +55,8 @@ drop out, leaving 69 points of base picks.
 ## The Engineer
 
 The Engineer (xSP10 Engineer) and the Barbed Wire and Pillbox it builds are hidden in the game's data unless a
-scenario shows them; the mod shows them for every civilization.
+scenario shows them; the mod shows them for every civilization. The Engineer trains at the barracks, in the slot to
+the right of the Flamethrower.
 
 Needs OpenEE64 x64-mods from daa64bb8b.
 
