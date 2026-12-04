@@ -199,3 +199,10 @@ ee.trait("Orthodox Churches", {
     tags = { "russia", "novaya_russia" },
     look_of = { "b  Temple", "x Orthodox Church", from = E.dark },
 })
+
+-- The Mosque: the Ottoman Empire and the Moors build the Temple drawn as the Mosque from the Dark Age on, every later
+-- age too; the look alone, as the Asian House.
+ee.trait("Mosques", {
+    tags = { "ottoman_empire", "moors" },
+    look_of = { "b  Temple", "x Mosque", from = E.dark },
+})

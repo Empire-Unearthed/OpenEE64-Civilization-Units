@@ -50,13 +50,15 @@ Needs OpenEE64 1.0.4 or later (the buildings' looks: `look_of`).
 
 ## Civilization buildings
 
-Some civilizations build a regular building in a look of their own, through every later age. Only the look changes:
-the building keeps its name, button, hit points and every other stat. A worked example of `look_of`.
+Some civilizations build a regular building in a look of their own, through every later age: its model, size, build
+button and portrait. The building keeps its name, hot key, hit points and every other stat. A worked example of
+`look_of`.
 
 | Civilization (tag)            | Building | Looks like      | From          |
 |-------------------------------|----------|-----------------|---------------|
 | Japan, China (`asian`)        | House    | Asian House     | Middle Ages   |
 | Russia, Novaya Russia         | Temple   | Orthodox Church | Dark Age      |
+| Ottoman Empire, Moors         | Temple   | Mosque          | Dark Age      |
 
 A custom civilization that carries the tag (`ee.civilization("My Civ"):tag("asian")`) gets the look too.
 
