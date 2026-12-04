@@ -12,7 +12,7 @@ unchanged.
   </tr>
   <tr>
     <td><img src="docs/images/germany.jpg" alt="Germany: German Infantry, German Machine Gunner and ME110" width="100%"></td>
-    <td><img src="docs/images/russia.jpg" alt="Russia: Black Robe" width="100%"></td>
+    <td><img src="docs/images/russia.jpg" alt="Russia: Black Robe and Orthodox Churches" width="100%"></td>
   </tr>
 </table>
 
