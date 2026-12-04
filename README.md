@@ -5,6 +5,17 @@ Civilizations train their own unique units in place of the regular ones, for
 hot key. Upgrades into and out of the regular unit lead into and out of the unique one. Other civilizations are
 unchanged.
 
+<table>
+  <tr>
+    <td><img src="docs/images/japan.jpg" alt="Japan: Samurai, Ashikagu Arquebus and Asian Houses" width="100%"></td>
+    <td><img src="docs/images/classical-greece.jpg" alt="Classical Greece: Royal Guard and Companion Cavalry" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/germany.jpg" alt="Germany: German Infantry, German Machine Gunner and ME110" width="100%"></td>
+    <td><img src="docs/images/russia.jpg" alt="Russia: Black Robe" width="100%"></td>
+  </tr>
+</table>
+
 | Civilization (tag)            | Unique unit           | Replaces             |
 |-------------------------------|-----------------------|----------------------|
 | Great Britain, England        | British Infantry      | Grenadier            |
@@ -35,7 +46,19 @@ unchanged.
 Each unique unit has the same hit points, attack, range, speed and armor as the unit it replaces. Where one differed a little in the
 game's data (the German Machine Gunner's gun armor, the P-38's speed, the FW190's turning, the MiG-15's and F-86's hit points and turning, the ME110's hit points, the planes' and the
 Agincourt's counters, the Agincourt's cost), the mod gives it every gameplay stat of the unit it replaces (`stats_of`, and the Agincourt's costs by `costs_of`), keeping their own name, look, sounds and projectile.
-Needs OpenEE64 1.0.3 or later.
+Needs OpenEE64 1.0.4 or later (the buildings' looks: `look_of`).
+
+## Civilization buildings
+
+Some civilizations build a regular building in a look of their own, through every later age. Only the look changes:
+the building keeps its name, button, hit points and every other stat. A worked example of `look_of`.
+
+| Civilization (tag)            | Building | Looks like      | From          |
+|-------------------------------|----------|-----------------|---------------|
+| Japan, China (`asian`)        | House    | Asian House     | Middle Ages   |
+| Russia, Novaya Russia         | Temple   | Orthodox Church | Dark Age      |
+
+A custom civilization that carries the tag (`ee.civilization("My Civ"):tag("asian")`) gets the look too.
 
 ## Civilizations added
 

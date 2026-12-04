@@ -182,3 +182,20 @@ for _, u in ipairs(UNIQUE_UNITS) do
     local unique, regular, tags = u[1], u[2], u[3]
     ee.trait(unique, { replace_unit = { regular, unique }, tags = tags })
 end
+
+-- The Asian House: Japan and China (tagged asian) build the House drawn as the Asian House from the Middle Ages on,
+-- every later age too. The look alone: the House keeps its name, button, hit points and every other stat. For one age
+-- only, or any ages: ages = { E.middle, E.imperial }; to close a range: to = E.imperial.
+ee.civilization("Japan"):tag("asian")
+ee.civilization("China"):tag("asian")
+ee.trait("Asian Houses", {
+    tags = { "asian" },
+    look_of = { "b  House", "x House - Asian", from = E.middle },
+})
+
+-- The Orthodox Church: Russia and Novaya Russia build the Temple drawn as the Orthodox Church from the Dark Age on,
+-- every later age too; the look alone, as the Asian House.
+ee.trait("Orthodox Churches", {
+    tags = { "russia", "novaya_russia" },
+    look_of = { "b  Temple", "x Orthodox Church", from = E.dark },
+})
