@@ -161,6 +161,33 @@ ee.add_civilization("Inca", {
     computers = { from = E.copper, to = E.dark },
 })
 
+-- Ancient Egypt (the Old to the New Kingdom): chariot archers and Nubian bowmen, the Nile's farms, the stone of the
+-- pyramids and temples raised fast and built to last, the priests and their magic, and the boats of the Nile.
+ee.add_civilization("Ancient Egypt", {
+    name = "ancient_egypt",
+    era  = "prehistoric_to_dark_ages",
+    upgrades = {
+        { "Cavalry - Ranged", "civ_bonus_attack" },
+        { "Cavalry - Ranged", "civ_bonus_speed" },
+        { "Archers - Foot", "civ_bonus_range" },
+        { "Archers - Foot", "civ_bonus_attack" },
+        { "Civ - Economy", "farming" },
+        { "Civ - Economy", "stone_mining" },
+        { "Civ - Bldgs, Walls, Towers", "build_time_decrease" },
+        { "Civ - Bldgs, Walls, Towers", "civ_bonus_hit_points" },
+        { "Religion - Priests", "civ_bonus_range" },
+        { "Religion - Priests", "civ_bonus_hit_points" },
+        { "Religion - Prophets", "civ_bonus_range" },
+        { "Religion - Prophets", "civ_bonus_hit_points" },
+        { "Civ - Citizens", "civ_bonus_speed" },
+        { "Cavalry - Sword", "civ_bonus_hit_points" },
+        { "Infantry - Spear (Melee)", "civ_bonus_hit_points" },
+        { "Siege Weapons", "civ_bonus_hit_points" },
+        { "Ships - Galleys, Transports, Subs", "build_time_decrease" },
+    },
+    computers = { from = E.copper, to = E.bronze },
+})
+
 -- The Engineer, for every civilization: its technology and the Barbed Wire and Pillbox it builds, hidden in the game's
 -- data unless a scenario shows them, shown.
 technology "b Barb Wire"    { obsoleted_by_default = false }   -- 10011

@@ -68,6 +68,9 @@ the `asian` civilizations also build the Barracks drawn as the game's Pagoda fro
 
 A custom civilization that carries the tag (`ee.civilization("My Civ"):tag("asian")`) gets the look too.
 
+Ancient Egypt's buildings in an Egyptian style, and the historical skin and hair colors, are a mod of their own,
+Faction Diversity.
+
 ## Civilizations added
 
 The mod adds the civilizations its units need that the game lacks. The first declaration of a civilization wins
@@ -77,6 +80,7 @@ The mod adds the civilizations its units need that the game lacks. The first dec
 |----------------|-------------------------------|--------------------------|--------|-----------|
 | Persian Empire | Prehistoric to Dark Ages      | Bronze to Dark           | 100    | spearmen, archers, sword and horse-archer cavalry, citizens' speed, farming, gold, building time, conversion resistance, priests, siege, galleys |
 | Moors          | Middle Ages to Industrial Age | Dark to Renaissance      | 100    | swordsmen, sword cavalry, horse archers, archers' range, gold, farming, walls and towers, galleys, siege rate of fire, priests, citizens, conversion resistance |
+| Ancient Egypt  | Prehistoric to Dark Ages      | Copper to Bronze         | 97     | chariot archers, archers, farming, stone, buildings' time and hit points, priests, prophets, citizens' speed, chariots, spearmen, siege, Nile boats |
 | Inca           | Prehistoric to Dark Ages      | Copper to Dark           | 100    | archers (slingers), swordsmen, spearmen, citizens, farming, stone, gold, walls and towers, priests, prophets, reed boats, mountain combat |
 | Japan          | Digital Age to Nano Age       | Digital to Nano          | 69*    | Art of Conquest's Japan; with Art of Conquest on, its own is used |
 

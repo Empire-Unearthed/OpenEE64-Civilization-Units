@@ -2,4 +2,5 @@ japan = Japan
 persian_empire = Persian Empire
 moors = Moors
 inca = Inca
+ancient_egypt = Ancient Egypt
 unit_p_38_lightning = P-38 Lightning Fighter/Bomber
