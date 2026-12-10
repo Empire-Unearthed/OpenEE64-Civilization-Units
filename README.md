@@ -56,9 +56,12 @@ button and portrait. The building keeps its name, hot key, hit points and every 
 
 | Civilization (tag)            | Building | Looks like      | From          |
 |-------------------------------|----------|-----------------|---------------|
-| Japan, China (`asian`)        | House    | Asian House     | Middle Ages   |
-| Russia, Novaya Russia         | Temple   | Orthodox Church | Dark Age      |
+| Japan, China, Korea (`asian`) | House    | Asian House     | Middle Ages   |
+| Russia, Novaya Russia, Byzantine Rome | Temple | Orthodox Church | Dark Age |
 | Ottoman Empire, Moors         | Temple   | Mosque          | Dark Age      |
+
+Korea is Art of Conquest's: it gets the Asian House when Art of Conquest loads before this mod, and is not there
+otherwise.
 
 A custom civilization that carries the tag (`ee.civilization("My Civ"):tag("asian")`) gets the look too.
 

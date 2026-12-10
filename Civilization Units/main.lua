@@ -188,15 +188,19 @@ end
 -- only, or any ages: ages = { E.middle, E.imperial }; to close a range: to = E.imperial.
 ee.civilization("Japan"):tag("asian")
 ee.civilization("China"):tag("asian")
+-- and Korea, which only Art of Conquest has: when it loads before this mod, its Korea is there to tag
+if ee.has_civilization("Korea") then
+    ee.civilization("Korea"):tag("asian")
+end
 ee.trait("Asian Houses", {
     tags = { "asian" },
     look_of = { "b  House", "x House - Asian", from = E.middle },
 })
 
--- The Orthodox Church: Russia and Novaya Russia build the Temple drawn as the Orthodox Church from the Dark Age on,
--- every later age too; the look alone, as the Asian House.
+-- The Orthodox Church: Russia, Novaya Russia and Byzantine Rome build the Temple drawn as the Orthodox Church from
+-- the Dark Age on, every later age too; the look alone, as the Asian House.
 ee.trait("Orthodox Churches", {
-    tags = { "russia", "novaya_russia" },
+    tags = { "russia", "novaya_russia", "byzantine_rome" },
     look_of = { "b  Temple", "x Orthodox Church", from = E.dark },
 })
 
