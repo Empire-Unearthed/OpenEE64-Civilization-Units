@@ -63,6 +63,9 @@ button and portrait. The building keeps its name, hot key, hit points and every 
 Korea is Art of Conquest's: it gets the Asian House when Art of Conquest loads before this mod, and is not there
 otherwise.
 
+With the setting **Pagoda barracks for Asian civilizations** on (the Mods page; off by default, read at the start)
+the `asian` civilizations also build the Barracks drawn as the game's Pagoda from the Middle Ages on.
+
 A custom civilization that carries the tag (`ee.civilization("My Civ"):tag("asian")`) gets the look too.
 
 ## Civilizations added

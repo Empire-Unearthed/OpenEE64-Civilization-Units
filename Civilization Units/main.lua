@@ -197,6 +197,16 @@ ee.trait("Asian Houses", {
     look_of = { "b  House", "x House - Asian", from = E.middle },
 })
 
+-- The Pagoda: with the setting "asian_pagoda_barracks" on (config.ini; off by default), the civilizations tagged asian
+-- build the Barracks drawn as the game's Pagoda from the Middle Ages on, the age of its model, every later age too;
+-- the look alone, as the Asian House. The setting is read as the data loads: a change takes effect at the next start.
+if ee.setting("asian_pagoda_barracks") then
+    ee.trait("Pagoda Barracks", {
+        tags = { "asian" },
+        look_of = { "b  Barracks", "x Pagoda", from = E.middle },
+    })
+end
+
 -- The Orthodox Church: Russia, Novaya Russia and Byzantine Rome build the Temple drawn as the Orthodox Church from
 -- the Dark Age on, every later age too; the look alone, as the Asian House.
 ee.trait("Orthodox Churches", {
